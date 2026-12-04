@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brecha de Contenção | SCP</title>
+    <link rel="stylesheet" href="jogo.css">
+    <link rel="stylesheet" href="jogo.css">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <div class="cabecalho-logo">
+            <span class="titulo-site">Fundação SCP — Simulador de Contenção</span>
+        </div>
+    </header>
+
+    <!-- Cabeçalho igual ao modelo (Título/Logo à esquerda, Links à direita) -->
+    <header class="cabecalho">
+        <div class="cabecalho-logo">
+            <img class="cabecalho-imagem" src="scp.jpeg" alt="Logo SCP">
+            <span class="titulo-site">Fundação SCP</span>
+        </div>
+
+        <nav class="menu">
+            <ul>
+                <li><a href="index.html">Menu</a></li>
+                <li><a href="arquivo.html">SCPS</a></li>
+                <li><a href="jogo.html">Games</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main class="area-jogo">
+        <div class="painel-status">
+            <div class="status-item">Cartões: <span id="cartoes">0</span>/5</div>
+            <div class="status-item">
+                Piscar:
+                <div class="barra-fundo">
+                    <div id="barra-piscar" class="barra-preenchimento"></div>
+                </div>
+            </div>
+            <div class="status-item" id="mensagem-status">Encontre os 5 cartões e vá para a saída!</div>
+        </div>
+
+        <div class="canvas-container">
+            <canvas id="telaJogo" width="800" height="500"></canvas>
+            
+            <!-- Tela inicial / Game Over / Vitória -->
+            <div id="overlay" class="overlay">
+                <h2 id="overlay-titulo">BRECHA DE CONTENÇÃO: SCP-173</h2>
+                <p id="overlay-texto">
+                    Use <b>W, A, S, D</b> ou <b>Setas</b> para andar.<br>
+                    Aponte o <b>Mouse</b> para iluminar e congelar o SCP-173.<br>
+                    Aperte <b>ESPAÇO</b> para piscar manualmente.
+                </p>
+                <button id="btn-iniciar">INICIAR MISSÃO</button>
+            </div>
+        </div>
+    </main>
+
+    <footer class="rodape">
+        <p>©2026 | SCP | Todos os Direitos Reservados.</p>
+    </footer>
+
+    <script src="jogo.js"></script>
+</body>
+</html>
