@@ -7,9 +7,10 @@ body{
 font-family: "Poppins", sans-serif;
 }
 header{
-    width: 1980px;
-    height: 400px;
-    background: #000;
+    background-color: #000;
+    color: #ffffff;
+    width: 100%;
+    padding: 20px;
 }
 .cabecalho-itens{
 max-width: 1980px;
