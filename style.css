@@ -160,17 +160,22 @@ main {
     border-top: 1px solid #262626;
 }
 
-.rodape-links {
-    margin-top: 6px;
-    font-size: 13px;
-    color: #999999;
+html, body {
+    height: 100%;
+    margin: 0;
 }
 
-.rodape a {
-    color: #ffffff;
-    text-decoration: none;
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
 }
 
-.rodape a:hover {
-    text-decoration: underline;
+main {
+    flex: 1; /* Empurra o rodapé para o final da tela */
+}
+
+.rodape {
+    margin-top: auto;
+    width: 100%;
 }
